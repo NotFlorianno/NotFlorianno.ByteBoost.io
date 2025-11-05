@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteBoost - Soluções em TI e Segurança</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">ByteBoost</a>
+            <ul class="nav-links">
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-hamburguer">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Sua empresa parada por problemas de TI? Nunca mais.</h1>
+                    <p>Especialistas em suporte, segurança de redes e soluções em nuvem. Deixe a tecnologia complicada conosco e foque no seu negócio.</p>
+                    <a href="#contato" class="btn btn-primario">Fale com um Especialista</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos">
+            <div class="container">
+                <h2 class="titulo-secao-clara">Nossas Soluções</h2>
+                <div class="servicos-grid">
+                    
+                    <div class="servico-card">
+                        <h3 class="servico-titulo">Suporte Técnico</h3>
+                        <p class="servico-descricao">Help Desk rápido e eficiente para resolver os problemas de TI da sua equipe, online ou presencialmente.</p>
+                        <div class="servico-botoes">
+                            <a href="#contato" class="btn btn-primario-escuro">Solicitar Suporte</a>
+                            <a href="#" class="btn btn-secundario-escuro">Ver Planos</a>
+                        </div>
+                    </div>
+
+                    <div class="servico-card">
+                        <h3 class="servico-titulo">Segurança de Redes</h3>
+                        <p class="servico-descricao">Protegemos seus dados com firewalls, VPNs e monitoramento ativo contra ameaças e invasões.</p>
+                        <div class="servico-botoes">
+                            <a href="#contato" class="btn btn-primario-escuro">Proteger minha Rede</a>
+                            <a href="#" class="btn btn-secundario-escuro">Saber Mais</a>
+                        </div>
+                    </div>
+
+                    <div class="servico-card">
+                        <h3 class="servico-titulo">Consultoria em Nuvem</h3>
+                        <p class="servico-descricao">Migramos sua infraestrutura para a nuvem (AWS, Azure) otimizando custos e aumentando a performance.</p>
+                        <div class="servico-botoes">
+                            <a href="#contato" class="btn btn-primario-escuro">Agendar Consultoria</a>
+                            <a href="#" class="btn btn-secundario-escuro">Saber Mais</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <div class="container">
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <h2 class="titulo-secao-clara">Construído para o Seu Sucesso</h2>
+                        <p>A ByteBoost nasceu de uma premissa simples: a tecnologia deve ser uma aliada, não um obstáculo. Somos mais do que "o pessoal da TI"; somos parceiros estratégicos focados em garantir que sua infraestrutura seja segura, eficiente e escalável.</p>
+                        <p>Com mais de 10 anos de experiência combinada em segurança cibernética e suporte de infraestrutura, nossa missão é blindar sua operação para que você possa focar no que realmente importa: crescer seu negócio.</p>
+                    </div>
+                    <div class="sobre-imagem">
+                        <img src="byteboost-sobre-bg.jpg" alt="Equipe ByteBoost em reunião de estratégia">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contato">
+            <div class="container">
+                <h2 class="titulo-secao-escura">Pronto para dar um Boost na sua TI?</h2>
+                <p class="subtitulo-secao-escura">Envie sua mensagem e um de nossos especialistas retornará em até 24 horas.</p>
+                
+                <form class="form-contato" id="form-contato">
+                    <div class="form-grid">
+                        <div class="form-grupo">
+                            <label for="nome">Seu nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required>
+                        </div>
+                        <div class="form-grupo">
+                            <label for="empresa">Nome da Empresa (Opcional)</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Ex: Silva Ltda.">
+                        </div>
+                        <div class="form-grupo">
+                            <label for="email">Seu E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="Ex: joao.silva@email.com" required>
+                        </div>
+                        <div class="form-grupo">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="Ex: (11) 99999-9999" required>
+                        </div>
+                        <div class="form-grupo-full">
+                            <label for="mensagem">Como podemos ajudar?</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva seu desafio ou necessidade..." required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primario">Enviar Mensagem</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    
+    </main>
+
+    <div id="toast-notificacao" class="toast-escondido"></div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - ByteBoost Soluções em TI. (Design por V. Floriano)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

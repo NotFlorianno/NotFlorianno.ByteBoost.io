@@ -1,0 +1,487 @@
+/* --- Importação da Fonte (Poppins) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+/* --- Reset Básico & Nova Paleta de Cores --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta (Definida pelo Analista) */
+    --cor-fundo-escuro: #0A1626;
+    --cor-destaque: #D9AA71;
+    --cor-marrom-medio: #A6774E;
+    --cor-marrom-escuro: #734434;
+    --cor-vermelho-terra: #8C3027;
+
+    /* Cores de Base */
+    --cor-texto-claro: #E6E6E6;
+    --cor-texto-escuro: #333333; /* Texto para fundos claros */
+    --cor-fundo-claro: #FFFFFF; /* Para as seções "brancas" (Nissan) */
+}
+
+html {
+    scroll-behavior: smooth; 
+    scroll-padding-top: 70px; /* Altura do header */
+}
+
+body {
+    font-family: 'Poppins', -apple-system, sans-serif;
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-texto-escuro); /* Texto padrão do site agora é escuro */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* --- Cabeçalho & Navegação --- */
+header {
+    background-color: var(--cor-fundo-escuro); 
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--cor-marrom-medio); /* Borda sutil da paleta */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--cor-destaque); /* Destaque no logo */
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--cor-texto-claro);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--cor-fundo-escuro);
+    background-color: var(--cor-destaque); 
+}
+
+.menu-hamburguer {
+    display: none; /* Escondido no Desktop */
+    flex-direction: column;
+    justify-content: space-around;
+    width: 28px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    width: 100%;
+    height: 3px;
+    background-color: var(--cor-texto-claro);
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Animação do "X" */
+.menu-hamburguer.ativo span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+.menu-hamburguer.ativo span:nth-child(2) {
+    opacity: 0;
+}
+.menu-hamburguer.ativo span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+}
+
+
+/* --- Botões (Baseado no Nissan) --- */
+.btn {
+    padding: 0.85rem 2rem;
+    border-radius: 50px; /* Estilo Nissan (arredondado) */
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Botão Primário (Fundo Destaque, Texto Escuro) - Para Seção Hero */
+.btn-primario {
+    background-color: var(--cor-destaque); 
+    color: var(--cor-fundo-escuro); 
+}
+
+.btn-primario:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(217, 170, 113, 0.2);
+}
+
+/* --- Seção Hero (Baseado no Nissan) --- */
+#hero {
+    min-height: 100vh; /* Ocupa a tela inteira */
+    background-image: linear-gradient(rgba(10, 22, 38, 0.6), rgba(10, 22, 38, 0.8)), 
+                      url('byteboost-hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--cor-texto-claro); /* Texto do Hero é claro */
+    
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    padding-top: 70px; /* Compensa o header */
+}
+
+#hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    max-width: 700px; /* Limita largura do título */
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: var(--cor-texto-claro);
+    margin-bottom: 2.5rem;
+    max-width: 600px; /* Limita largura do texto */
+}
+
+/* --- Rodapé --- */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 0; /* Removido margin-top para colar no contato */
+    position: relative; 
+    z-index: 2;
+    background-color: var(--cor-fundo-escuro); /* Rodapé escuro */
+    color: var(--cor-texto-claro);
+    border-top: 1px solid var(--cor-marrom-medio); 
+}
+
+
+/* --- Seção de Serviços --- */
+.titulo-secao-clara {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-fundo-escuro); /* Título Azul Noite */
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+#servicos {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--cor-fundo-claro); /* Fundo Branco (Nissan) */
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas */
+    gap: 2rem;
+}
+
+.servico-card {
+    background-color: var(--cor-fundo-claro);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    border: 1px solid #EEE;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.servico-titulo {
+    font-size: 1.5rem;
+    color: var(--cor-fundo-escuro);
+    margin-bottom: 1rem;
+}
+
+.servico-descricao {
+    font-size: 1rem;
+    color: var(--cor-texto-escuro);
+    margin-bottom: 2rem;
+    flex-grow: 1; 
+}
+
+.servico-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Botão Primário para Seções Claras (Fundo Escuro, Texto Claro) */
+.btn-primario-escuro {
+    background-color: var(--cor-fundo-escuro);
+    color: var(--cor-texto-claro);
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+}
+.btn-primario-escuro:hover {
+    background-color: var(--cor-marrom-escuro);
+}
+
+/* Botão Secundário para Seções Claras (Borda Escura, Texto Escuro) */
+.btn-secundario-escuro {
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-fundo-escuro);
+    border: 2px solid var(--cor-fundo-escuro);
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+}
+.btn-secundario-escuro:hover {
+    background-color: var(--cor-fundo-escuro);
+    color: var(--cor-texto-claro);
+}
+
+
+/* --- Seção Sobre Nós --- */
+#sobre {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--cor-fundo-claro);
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.sobre-texto h2 {
+    text-align: left; /* Alinha título à esquerda */
+    margin-bottom: 1.5rem;
+}
+
+.sobre-texto p {
+    font-size: 1.1rem;
+    color: var(--cor-texto-escuro);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* --- Seção de Contato --- */
+#contato {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--cor-fundo-escuro); /* Fundo Azul Noite */
+    color: var(--cor-texto-claro);
+}
+
+.titulo-secao-escura {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-texto-claro); /* Título Claro */
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.subtitulo-secao-escura {
+    font-size: 1.1rem;
+    color: var(--cor-destaque); /* Subtítulo Dourado */
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.form-contato {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colunas */
+    gap: 1.5rem;
+}
+
+.form-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz a mensagem ocupar as 2 colunas */
+.form-grupo-full {
+    grid-column: 1 / -1; 
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grupo label,
+.form-grupo-full label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--cor-destaque);
+    margin-bottom: 0.5rem;
+}
+
+.form-grupo input,
+.form-grupo-full textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    border: 1px solid var(--cor-marrom-medio);
+    background-color: var(--cor-fundo-escuro);
+    color: var(--cor-texto-claro);
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.form-grupo input::placeholder,
+.form-grupo-full textarea::placeholder {
+    color: #AAA;
+    opacity: 0.5;
+}
+
+.form-grupo-full textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-submit {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Estilo para campos inválidos */
+.campo-invalido {
+    border-color: var(--cor-vermelho-terra) !important; /* Borda vermelha */
+    box-shadow: 0 0 5px rgba(220, 50, 50, 0.5); /* Sombra vermelha */
+}
+
+
+/* --- Notificação "Balão" (Toast) --- */
+#toast-notificacao {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px); /* Começa fora da tela */
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 500;
+    color: var(--cor-fundo-escuro);
+    z-index: 1001;
+    opacity: 0;
+    transition: all 0.3s ease-out;
+}
+
+#toast-notificacao.toast-visivel {
+    transform: translateX(-50%) translateY(0); /* Entra na tela */
+    opacity: 1;
+}
+
+#toast-notificacao.toast-escondido {
+    transform: translateX(-50%) translateY(-100px); /* Sai da tela */
+    opacity: 0;
+}
+
+/* Cor de sucesso (padrão) */
+#toast-notificacao {
+    background-color: var(--cor-destaque);
+}
+
+/* Cor de erro */
+#toast-notificacao.toast-erro {
+    background-color: var(--cor-vermelho-terra);
+    color: var(--cor-texto-claro);
+}
+
+
+/* --- Responsividade (Mobile) --- */
+@media (max-width: 768px) {
+    
+    .menu-hamburguer {
+        display: flex; /* Mostra o ícone no mobile */
+    }
+    
+    .nav-links {
+        display: none; /* Esconde os links normais */
+        position: absolute;
+        top: 69px; /* Altura do header */
+        left: 0;
+        width: 100%;
+        background-color: var(--cor-fundo-escuro);
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links.ativo {
+        display: flex; /* Mostra o menu quando o JS adicionar a classe */
+    }
+
+    .nav-links li {
+        margin: 0;
+    }
+    
+    .nav-links a {
+        padding: 1rem;
+        display: block;
+        border-bottom: 1px solid var(--cor-marrom-medio);
+    }
+    
+    
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+    }
+
+    .servico-descricao {
+        min-height: auto; 
+        flex-grow: 0; 
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+    }
+    .sobre-texto h2 {
+        text-align: center; /* Centraliza título no mobile */
+    }
+    .sobre-imagem {
+        order: -1; /* Coloca a imagem ANTES do texto no mobile */
+        margin-bottom: 2rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+    }
+}
